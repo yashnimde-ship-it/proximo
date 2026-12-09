@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.npz
+.numba_cache/
+data/*.npz
+.DS_Store
+venv/
+.venv/
+
+.claude/
